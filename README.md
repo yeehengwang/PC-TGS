@@ -2,13 +2,13 @@
 
 [Ye Xue](https://yokoxue.github.io/), [Yiheng Wang](https://yeehengwang.github.io/), Xinhua Shao, Qi Yan, Shutao Zhang, [Tsung-Hui Chang](https://myweb.cuhk.edu.cn/changtsunghui/Home)
 
-[![Paper](https://img.shields.io/badge/Paper-IEEE-blue)](https://doi.org/10.1109/TWC.2026.3696997)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b)](https://arxiv.org/abs/2606.18734v1)
 [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/yeehengwang/HUAWEI-RF-3DGS-Project)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://chenjiadie.github.io/PC-TGS/)
 
 ![PC-TGS Framework](flow_00.png)
 
-PC-TGS is the first framework to **extrapolate** channel angular power spectrum (APS) to unmeasured outdoor locations by integrating sparse RSRP measurements with dense LiDAR geometry. Published at **IEEE Transactions on Wireless Communications, 2026**.
+PC-TGS is the first framework to **extrapolate** channel angular power spectrum (APS) to unmeasured outdoor locations by integrating sparse RSRP measurements with dense LiDAR geometry. Available on **arXiv, 2026**.
 
 For details, full performance comparisons, and BibTeX, see the [Project Page](https://chenjiadie.github.io/PC-TGS/).
 
@@ -79,15 +79,13 @@ python train_radsplatter_new.py \
 If you find this work helpful, please cite:
 
 ```bibtex
-@article{xue2026point,
+@misc{xue2026point,
   title={Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting},
   author={Xue, Ye and Wang, Yiheng and Shao, Xinhua and Yan, Qi and Zhang, Shutao and Chang, Tsung-Hui},
-  journal={IEEE Transactions on Wireless Communications},
-  volume={25},
-  pages={17816--17830},
   year={2026},
-  publisher={IEEE},
-  doi={10.1109/TWC.2026.3696997}
+  eprint={2606.18734},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2606.18734v1}
 }
 ```
 
