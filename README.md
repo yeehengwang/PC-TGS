@@ -79,13 +79,14 @@ python train_radsplatter_new.py \
 If you find this work helpful, please cite:
 
 ```bibtex
-@misc{xue2026point,
+@article{xue2026point,
   title={Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting},
   author={Xue, Ye and Wang, Yiheng and Shao, Xinhua and Yan, Qi and Zhang, Shutao and Chang, Tsung-Hui},
+  journal={IEEE Transactions on Wireless Communications},
+  volume={25},
+  pages={17816--17830},
   year={2026},
-  eprint={2606.18734},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2606.18734v1}
+  publisher={IEEE}
 }
 ```
 
