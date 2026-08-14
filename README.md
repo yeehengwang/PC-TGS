@@ -1,16 +1,34 @@
-# PC-TGS: Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting
+# PC-TGS
 
-[Ye Xue](https://yokoxue.github.io/), [Yiheng Wang](https://yeehengwang.github.io/), Xinhua Shao, Qi Yan, Shutao Zhang, [Tsung-Hui Chang](https://myweb.cuhk.edu.cn/changtsunghui/Home)
+**Official implementation** of:
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b)](https://arxiv.org/abs/2606.18734v1)
-[![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/yeehengwang/HUAWEI-RF-3DGS-Project)
-[![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://chenjiadie.github.io/PC-TGS/)
+> **Point-Cloud-Assistant Localized Statistical Channel Prediction
+> by Tangent Gaussian Splatting**
+
+**IEEE Transactions on Wireless Communications, 2026**
+
+**Authors:** [Ye Xue](https://yokoxue.github.io/), [Yiheng Wang](https://yeehengwang.github.io/), Xinhua Shao, Qi Yan, Shutao Zhang, and [Tsung-Hui Chang](https://myweb.cuhk.edu.cn/changtsunghui/Home)
+
+PC-TGS is a point-cloud-assisted radio-frequency Gaussian Splatting framework for localized statistical channel prediction. It extrapolates the channel angular power spectrum (APS) to unmeasured outdoor locations using sparse RSRP measurements and dense LiDAR point clouds.
+
+PC-TGS may also be searched as PCTGS or PCT-GS; the official method name used in the paper is PC-TGS.
+
+- **Paper:** [arXiv](https://arxiv.org/abs/2606.18734)
+- **Published version:** [IEEE Xplore](https://doi.org/10.1109/TWC.2026.3696997)
+- **Project page:** [Project Page](https://chenjiadie.github.io/PC-TGS/)
+- **Code:** [This repository](https://github.com/chenjiadie/PC-TGS)
+- **Citation:** [BibTeX](#citation)
+- **License:** [MIT](LICENSE)
 
 ![PC-TGS Framework](flow_00.png)
 
-PC-TGS is the first framework to **extrapolate** channel angular power spectrum (APS) to unmeasured outdoor locations by integrating sparse RSRP measurements with dense LiDAR geometry. Available on **arXiv, 2026**.
+## Naming Note
 
-For details, full performance comparisons, and BibTeX, see the [Project Page](https://chenjiadie.github.io/PC-TGS/).
+The official method name is **PC-TGS**. Some source files retain the
+historical `radsplatter_*` filenames for implementation compatibility.
+In this repository, these files implement the PC-TGS framework and
+should not be interpreted as the official implementation of a separate
+paper.
 
 ---
 
@@ -86,7 +104,9 @@ If you find this work helpful, please cite:
   volume={25},
   pages={17816--17830},
   year={2026},
-  publisher={IEEE}
+  publisher={IEEE},
+  doi={10.1109/TWC.2026.3696997},
+  url={https://doi.org/10.1109/TWC.2026.3696997}
 }
 ```
 
