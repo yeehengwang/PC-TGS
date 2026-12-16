@@ -5,7 +5,7 @@
   <meta name="description" content="PC-TGS: Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting">
   <meta property="og:title" content="PC-TGS: Point-Cloud-Assistant Localized Statistical Channel Prediction"/>
   <meta property="og:description" content="Extrapolating channel angular power spectrum to unmeasured locations by integrating sparse radio measurements with dense LiDAR-based geometry."/>
-  <meta property="og:url" content="https://chenjiadie.github.io/PC-TGS/"/>
+  <meta property="og:url" content="https://yeehengwang.github.io/PC-TGS/"/>
   <meta property="og:image" content="static/images/flow_00.png"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
@@ -47,7 +47,7 @@
             Ye Xue, Yiheng Wang, Xinhua Shao, Qi Yan, Shutao Zhang, Tsung-Hui Chang
           </div>
           <div class="is-size-6" style="color: #555; margin-bottom: 1rem;">
-            arXiv, 2026
+            IEEE Transactions on Wireless Communications, 2026
           </div>
           <div class="publication-links">
             <span class="link-block">
@@ -57,10 +57,21 @@
               <span>Paper</span></a>
             </span>
             <span class="link-block">
-              <a href="https://github.com/chenjiadie/PC-TGS" target="_blank"
+              <a href="https://github.com/yeehengwang/PC-TGS" target="_blank"
               class="external-link button is-normal is-rounded is-dark">
               <span class="icon"><i class="fab fa-github"></i></span>
               <span>Code</span></a>
+            </span>
+            <span class="link-block">
+              <a href="https://doi.org/10.1109/TWC.2026.3696997" target="_blank"
+              class="external-link button is-normal is-rounded is-dark">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span>
+              <span>IEEE</span></a>
+            </span>
+            <span class="link-block">
+              <a href="https://yeehengwang.github.io/Point-Cloud-Radio-Fields/" target="_blank"
+              class="external-link button is-normal is-rounded is-dark">
+              <span>Research Overview</span></a>
             </span>
           </div>
         </div>
@@ -89,6 +100,19 @@
             6,310 RSRP samples) demonstrate that PC-TGS significantly outperforms state-of-the-art baselines
             in both accuracy and inference speed.
           </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0.5rem; padding-bottom: 1.5rem;">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4 has-text-centered">Point-Cloud-Assisted Gaussian Scatterer Learning</h2>
+        <div class="content has-text-justified">
+          <p>PC-TGS learns anisotropic Gaussian scatterers from dense LiDAR geometry and sparse RSRP measurements, then uses tangent-plane projection and depth-aware electromagnetic splatting for outdoor statistical channel prediction. The task is APS extrapolation to unmeasured outdoor locations, not only APS reconstruction. This extends the Gaussian scatterer representation used by <a href="https://yeehengwang.github.io/RadCloudSplat/">RadCloudSplat</a> from scalar radiomaps to angular-domain channel characteristics. Related implicit neural-field reconstruction is studied in <a href="https://yeehengwang.github.io/MM-LSCM/">MM-LSCM</a>. The series overview is <a href="https://yeehengwang.github.io/Point-Cloud-Radio-Fields/">Point-Cloud-Assisted Wireless Physical Field Learning</a>.</p>
         </div>
       </div>
     </div>
@@ -265,15 +289,14 @@
   <div class="container is-max-desktop content" style="position: relative;">
     <button style="position: absolute; top: 30%; right: 1%;" onclick="copyCode()">Copy</button>
     <h2 class="title is-4">Citation</h2>
-    <pre id="bibtex-code" style="font-size: 0.88rem;"><code>@misc{xue2026point,
-  title={Point-Cloud-Assistant Localized Statistical Channel Prediction
-         by Tangent Gaussian Splatting},
-  author={Xue, Ye and Wang, Yiheng and Shao, Xinhua and
-          Yan, Qi and Zhang, Shutao and Chang, Tsung-Hui},
+    <pre id="bibtex-code" style="font-size: 0.88rem;"><code>@article{xue2026point,
+  title={Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting},
+  author={Xue, Ye and Wang, Yiheng and Shao, Xinhua and Yan, Qi and Zhang, Shutao and Chang, Tsung-Hui},
+  journal={IEEE Transactions on Wireless Communications},
+  volume={25},
+  pages={17816--17830},
   year={2026},
-  eprint={2606.18734},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2606.18734v1}
+  doi={10.1109/TWC.2026.3696997}
 }</code></pre>
   </div>
 </section>
