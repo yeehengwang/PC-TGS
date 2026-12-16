@@ -9,14 +9,16 @@
 
 **Authors:** [Ye Xue](https://yokoxue.github.io/), [Yiheng Wang](https://yeehengwang.github.io/), Xinhua Shao, Qi Yan, Shutao Zhang, and [Tsung-Hui Chang](https://myweb.cuhk.edu.cn/changtsunghui/Home)
 
-PC-TGS is a point-cloud-assisted radio-frequency Gaussian Splatting framework for localized statistical channel prediction. It extrapolates the channel angular power spectrum (APS) to unmeasured outdoor locations using sparse RSRP measurements and dense LiDAR point clouds.
+PC-TGS is a point-cloud-assisted radio-frequency Gaussian Splatting framework for localized statistical channel prediction. It extrapolates the channel angular power spectrum (APS) to unmeasured outdoor locations using sparse RSRP measurements and dense LiDAR point clouds. The emphasis is APS extrapolation at unmeasured outdoor grids, not only APS reconstruction.
+
+Research overview: [Point-Cloud-Assisted Wireless Physical Field Learning](https://yeehengwang.github.io/Point-Cloud-Radio-Fields/)
 
 PC-TGS may also be searched as PCTGS or PCT-GS; the official method name used in the paper is PC-TGS.
 
 - **Paper:** [arXiv](https://arxiv.org/abs/2606.18734)
 - **Published version:** [IEEE Xplore](https://doi.org/10.1109/TWC.2026.3696997)
-- **Project page:** [Project Page](https://chenjiadie.github.io/PC-TGS/)
-- **Code:** [This repository](https://github.com/chenjiadie/PC-TGS)
+- **Project page:** [Project Page](https://yeehengwang.github.io/PC-TGS/)
+- **Code:** [This repository](https://github.com/yeehengwang/PC-TGS)
 - **Citation:** [BibTeX](#citation)
 - **License:** [MIT](LICENSE)
 
@@ -111,6 +113,29 @@ If you find this work helpful, please cite:
 ```
 
 ---
+
+## Related Research
+
+### Point-Cloud-Assisted Wireless Physical Field Learning
+
+This work is part of our research on multimodal wireless physical field learning using environmental LiDAR point clouds and sparse radio measurements.
+
+We investigate how propagation-relevant components can be discovered from dense geometric observations through both implicit neural fields and explicit Gaussian scatterer representations.
+
+| Method | Representation | Application | Paper | Code | Project |
+|---|---|---|---|---|---|
+| [MM-LSCM](https://arxiv.org/abs/2508.06054) | Multimodal Neural Radio Fields | APS Reconstruction | [arXiv](https://arxiv.org/abs/2508.06054) | [GitHub](https://github.com/yeehengwang/MM-LSCM) | [Project](https://yeehengwang.github.io/MM-LSCM/) |
+| [RadSplatter / RadCloudSplat](https://arxiv.org/abs/2502.12686) | Gaussian Scatterers | Radiomap Extrapolation | [arXiv](https://arxiv.org/abs/2502.12686) | [GitHub](https://github.com/yeehengwang/RadCloudSplat) | [Project](https://yeehengwang.github.io/RadCloudSplat/) |
+| [PC-TGS](https://arxiv.org/abs/2606.18734) | Tangent Gaussian Splatting | APS Extrapolation | [arXiv](https://arxiv.org/abs/2606.18734) | [GitHub](https://github.com/yeehengwang/PC-TGS) | [Project](https://yeehengwang.github.io/PC-TGS/) |
+
+### Broader Research Themes
+
+- Sparse Representation
+- Physical Field Learning
+- Multimodal Radio Field Learning
+- Gaussian Scatterer Learning
+
+[Research Overview](https://yeehengwang.github.io/Point-Cloud-Radio-Fields/)
 
 ## License
 
