@@ -11,7 +11,7 @@
 
 PC-TGS is a point-cloud-assisted radio-frequency Gaussian Splatting framework for localized statistical channel prediction. It extrapolates the channel angular power spectrum (APS) to unmeasured outdoor locations using sparse RSRP measurements and dense LiDAR point clouds. The emphasis is APS extrapolation at unmeasured outdoor grids, not only APS reconstruction.
 
-Research overview: [Point-Cloud-Assisted Wireless Physical Field Learning](https://yeehengwang.github.io/Point-Cloud-Radio-Fields/)
+Research overview: [Point-Cloud-Assisted Wireless Physical Field Learning](https://yeehengwang.github.io/Point-Cloud-Assisted-Wireless-Physical-Field-Learning/)
 
 PC-TGS may also be searched as PCTGS or PCT-GS; the official method name used in the paper is PC-TGS.
 
@@ -135,7 +135,7 @@ We investigate how propagation-relevant components can be discovered from dense 
 - Multimodal Radio Field Learning
 - Gaussian Scatterer Learning
 
-[Research Overview](https://yeehengwang.github.io/Point-Cloud-Radio-Fields/)
+[Research Overview](https://yeehengwang.github.io/Point-Cloud-Assisted-Wireless-Physical-Field-Learning/)
 
 ## License
 
